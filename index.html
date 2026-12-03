@@ -178,6 +178,12 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 
 /* ---------- Responsief ---------- */
 
+/* ---------- AFM-waarschuwing (officieel beeldmerk, zoals op munthypotheken.nl) ---------- */
+.afm-balk{background:#fff;text-align:center;padding:8px 16px 4px}
+.afm-balk img{display:inline-block;height:40px;width:auto;max-width:100%}
+@media (max-width:640px){.afm-balk img{height:32px}}
+@media (forced-colors:active){.afm-balk img{forced-color-adjust:none;background:#fff}}
+
 /* ---------- Schakelaar hoog contrast ---------- */
 .topbalk{background:#fff;border-bottom:1px solid #e3e5e2}
 .topbalk .wrap{display:flex;justify-content:flex-end;padding-top:6px;padding-bottom:6px}
@@ -263,6 +269,9 @@ html.hoog-contrast .hc-knop[aria-checked="false"] .schuif::after{background:#000
 <body>
 <a class="skip" href="#inhoud">Direct naar de inhoud</a>
 
+<div class="afm-balk" role="region" aria-label="Waarschuwing">
+  <img src="assets/afm-geld-lenen-kost-geld.svg" alt="Let op! Geld lenen kost geld" width="400" height="40">
+</div>
 <div class="topbalk" role="region" aria-label="Weergave">
   <div class="wrap">
     <button type="button" class="hc-knop" id="hcKnop" role="switch" aria-checked="false" title="Hoog contrast">

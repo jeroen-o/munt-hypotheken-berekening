@@ -23,6 +23,9 @@ Gekalibreerd tegen de live rekentool (23-11-2026). Uitkomsten zijn op ~3.000 tes
 
 **Tarieven bijwerken:** pas `CONFIG.rentes` en `CONFIG.tariefDatum` aan, bovenaan het script in `index.html`.
 
+## AFM-waarschuwing
+Bovenaan staat het officiële beeldmerk "Let op! Geld lenen kost geld" (`assets/afm-geld-lenen-kost-geld.svg`). Het bestand komt van munthypotheken.nl en is alleen bijgesneden tot het beeldmerk zelf, zodat het ook op mobiel goed leesbaar is.
+
 ## Hoog contrast
 Rechtsboven staat een schakelaar met het toegankelijkheidsicoon, net als op munthypotheken.nl. Daarmee zet je een hoog-contrastthema aan: zwart-wit, donkergroen `#004d36` en dikkere randen en focusringen. Alle tekst haalt dan minimaal 9:1 (AAA).
 - De schakelaar is een `role="switch"`, met toetsenbord te bedienen, en een schermlezer meldt "Hoog contrast staat aan/uit".
